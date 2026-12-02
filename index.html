@@ -231,6 +231,13 @@
 
     .continue:hover { background: #81fff1; }
     .continue span { font-size: 21px; font-weight: 500; line-height: 1; }
+    .card-donate {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .card-donate:hover { border-color: var(--accent); background: #123136; color: var(--accent); }
     .checkout-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
 
     .comment-label { margin-top: 20px; }
@@ -342,6 +349,7 @@
           <p class="field-hint" id="comment-hint">Your amount and comment appear after payment confirms. Keep wallet addresses and personal details out of your note.</p>
 
           <button class="continue" id="tracked-checkout" type="submit" hidden>Continue to Nanswap <span aria-hidden="true">→</span></button>
+          <a class="continue card-donate" href="https://donate.stripe.com/6oUbJ12bSgrQbVfgl42oE02">Donate via Card <span aria-hidden="true">→</span></a>
           <p class="form-error" id="checkout-error" role="alert" hidden></p>
           <noscript>
             <p class="no-script">Enable JavaScript to use donation tracking, or <button type="submit">continue to Nanswap directly</button>.</p>
@@ -363,7 +371,6 @@
 
     <footer class="site-footer">
       <a class="inline-link" href="https://github.com/VaporUnlocked">VaporUnlocked</a>
-      <a class="inline-link" href="https://nanswap.com/pay">Powered by Nanswap Pay <span class="arrow" aria-hidden="true">↗</span></a>
     </footer>
   </div>
 
